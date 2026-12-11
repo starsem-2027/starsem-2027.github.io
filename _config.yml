@@ -11,6 +11,7 @@ search: false
 plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
+  - jekyll-sitemap
 
 include:
   - _pages
