@@ -18,7 +18,6 @@ header:
 The 16th Joint Conference on Lexical and Computational Semantics (\*SEM2027) is organized and sponsored by SIGLEX (ACL), and will be co-located with ACL 2027.
 
 ## Important Dates
-
-[More details coming soon]
+(All deadlines are 11:59pm UTC-12h, AoE)
 
 {% include deadlines.html %}
