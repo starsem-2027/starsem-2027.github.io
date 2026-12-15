@@ -96,7 +96,7 @@ Submissions should follow the [ARR formatting requirements](https://github.com/a
 
 ## Important Dates
 
-(All deadlines will be 11:59pm UTC-12h, AoE)
+(All deadlines are 11:59pm UTC-12h, AoE)
 
 {% include deadlines.html %}
 
