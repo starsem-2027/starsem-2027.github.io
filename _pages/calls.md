@@ -90,7 +90,7 @@ Submissions should follow the [ARR formatting requirements](https://github.com/a
 
 ### Submission routes and deadlines
 
-\*SEM solicits direct submissions (not through ARR). The deadline for direct submissions will be in **April 2027,** and these submissions will be reviewed by the \*SEM2027 program committee. Submissions will be made through OpenReview.
+\*SEM solicits direct submissions (not through ARR). The deadline for direct submissions will be in **April 12, 2027,** and these submissions will be reviewed by the \*SEM2027 program committee. Submissions will be made through OpenReview, the direct submission link will be later uploaded here.
 
 **Multiple submission policy:** \*SEM does not prohibit the submission of work that is under consideration for another venue at the same time as the \*SEM review period. However, authors of such papers will be asked to declare this at submission time.
 
@@ -100,7 +100,7 @@ Submissions should follow the [ARR formatting requirements](https://github.com/a
 
 {% include deadlines.html %}
 
-The dates will be further clarified soon. Following the [ACL and ARR policies](https://www.aclweb.org/portal/content/report-acl-committee-anonymity-policy), there is no anonymity period requirement.
+Following the [ACL and ARR policies](https://www.aclweb.org/portal/content/report-acl-committee-anonymity-policy), there is no anonymity period requirement.
 
 ## Contact Information
 
